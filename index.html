@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Moved to wesourcery.com</title>
+  <meta name="robots" content="noindex">
+  <link rel="canonical" href="https://wesourcery.com/">
+  <script>
+    // Keep the path, query and fragment: herbyraynaud.com/a/b?c#d -> wesourcery.com/a/b?c#d
+    function redirectTarget(loc) {
+      return "https://wesourcery.com" + loc.pathname + loc.search + loc.hash;
+    }
+    if (typeof module !== "undefined") {
+      module.exports = { redirectTarget };
+    } else {
+      location.replace(redirectTarget(location));
+    }
+  </script>
+  <noscript><meta http-equiv="refresh" content="0; url=https://wesourcery.com/"></noscript>
+</head>
+<body>
+  <p>This site lives at <a href="https://wesourcery.com/">wesourcery.com</a>.</p>
+</body>
+</html>
